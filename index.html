@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Avinash Bhosale | Senior Software Engineer, Python &amp; GenAI</title>
-    <meta name="description" content="Avinash Bhosale is a Senior Software Engineer with 7+ years of experience building scalable Python, cloud, and Generative AI applications.">
+    <meta name="description" content="Avinash Bhosale is a Senior Software Engineer building scalable Python, cloud, and Generative AI applications.">
     <meta name="author" content="Avinash G Bhosale">
     <meta name="theme-color" content="#0b5f8a">
     <link rel="canonical" href="https://avinashgbhosale.github.io/">
@@ -60,7 +60,7 @@
                 </a>
             </div>
             <ul class="hero-facts" aria-label="Highlights">
-                <li><strong>7+</strong> years in software</li>
+                <li><strong><span class="years">8</span>+</strong> years in software</li>
                 <li><strong>AWS &amp; Azure</strong> cloud</li>
                 <li><strong>GenAI</strong> with LangChain &amp; RAG</li>
             </ul>
@@ -70,7 +70,7 @@
     <main id="main" class="container">
         <section id="about" class="section">
             <h2>About</h2>
-            <p>I'm a Senior Software Engineer with 7+ years of experience architecting scalable, cloud-based applications. I specialize in cloud technologies (AWS, Azure), microservices architecture, full-stack Python development, and Generative AI solutions built with frameworks like LangChain and Retrieval-Augmented Generation (RAG).</p>
+            <p>I'm a Senior Software Engineer with <span class="years">8</span>+ years of experience architecting scalable, cloud-based applications. I specialize in cloud technologies (AWS, Azure), microservices architecture, full-stack Python development, and Generative AI solutions built with frameworks like LangChain and Retrieval-Augmented Generation (RAG).</p>
             <p>I enjoy adopting new tools, including AI-driven ones, to streamline development and deployment, and I focus on reliable, high-performance systems that solve real business problems.</p>
         </section>
 
@@ -227,7 +227,10 @@
     </footer>
 
     <script>
-        document.getElementById("year").textContent = new Date().getFullYear();
+        const now = new Date();
+        document.getElementById("year").textContent = now.getFullYear();
+        const years = Math.floor((now.getFullYear() * 12 + now.getMonth() - 2018 * 12) / 12);
+        document.querySelectorAll(".years").forEach((el) => { el.textContent = years; });
     </script>
 </body>
 </html>
