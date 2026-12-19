@@ -407,8 +407,19 @@ h1, h2, h3 {
 }
 
 @media (max-width: 600px) {
+    .nav {
+        gap: 1rem;
+    }
+
+    .brand {
+        flex-shrink: 0;
+    }
+
     .nav-links {
         gap: 0.9rem;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none;
     }
 
     .nav-links a {
@@ -432,4 +443,46 @@ h1, h2, h3 {
     * {
         transition: none !important;
     }
+}
+
+/* Certifications, awards, education */
+.cred-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 1.5rem;
+}
+
+.cred-grid h3 {
+    margin: 0 0 0.6rem;
+    font-size: 0.95rem;
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.cred-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.cred-list li {
+    position: relative;
+    padding: 0.45rem 0 0.45rem 1.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.cred-list li:last-child {
+    border-bottom: none;
+}
+
+.cred-list li::before {
+    content: "";
+    position: absolute;
+    left: 0.2rem;
+    top: 0.95rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background: var(--accent);
+    transform: rotate(45deg);
 }
